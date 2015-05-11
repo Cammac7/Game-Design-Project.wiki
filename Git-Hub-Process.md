@@ -12,4 +12,6 @@ i.e. animate-sprite/20
 
 6. Test dev branch.
 
-7. Merge changes into master branch when we feel dev has been tested well enough.
+7. Once tested, create pull request that compares master and dev.
+
+7. Merge changes into master branch.
