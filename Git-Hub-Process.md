@@ -14,4 +14,6 @@ i.e. animate-sprite/20
 
 7. Once tested, create pull request that compares master and dev.
 
-7. Merge changes into master branch.
+8. Merge changes into master branch.
+
+9. If there are other branches that you are working on but haven't been pushed up yet, you need commit your changes (or git stash) and then merge master into that branch to get the latest changes.
