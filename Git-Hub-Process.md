@@ -1,8 +1,7 @@
 1. Pull all code in master branch
 
 2. Create new branch off of master with task name and ticket (issue) number
-   
-i.e. animate-sprite/20
+   i.e. animate-sprite/20
 
 3. Make the changes in your branch.
 
